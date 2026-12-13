@@ -61,8 +61,8 @@ You only need Docker. The saved model and explainers are already in `artifacts/`
 
 **1. Get the code**
 ```bash
-git clone https://github.com/AsaadNA/MLOPs.git
-cd MLOPs
+git clone https://github.com/AsaadNA/Airline-MLOPs.git
+cd Airline-MLOPs
 ```
 
 **2. Build and start the app**
