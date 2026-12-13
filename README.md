@@ -1,7 +1,7 @@
 # Explainable ML App: Airline Passenger Satisfaction
 
 **Machine Learning, Project 2: Building and Deploying an Explainable ML Application**
-By **Asaad Noman Abbasi (36408)** & **M Afnan Ul Haq (36376)**
+By **Asaad Noman Abbasi (36408)** & **S M Afnan Ul Haq (36376)**
 
 A web app that predicts whether an airline passenger is **satisfied** or **neutral/dissatisfied**, and explains *why* using **LIME** and **SHAP**.
 
